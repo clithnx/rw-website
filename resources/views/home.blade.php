@@ -16,7 +16,19 @@
         <div class="container navbar-isi">
 
             <a class="logo" href="#home">
-                Nusa<span>Host</span>
+                 <!-- Gambar logo -->
+                <img
+                    class="logo-gambar"
+                    src="{{ asset('image/logo.png') }}"
+                    alt=""
+                    width="44"
+                    height="44"
+                >
+
+                <!-- Nama website -->
+                <span class="logo-nama">
+                    Nusa<span>Host</span>
+                </span>
             </a>
 
             <nav class="menu" aria-label="Menu utama">
@@ -496,7 +508,17 @@
 <footer class="footer">
     <div class="container footer-isi">
         <a class="logo" href="#home">
-            Nusa<span>Host</span>
+            <img
+                class="logo-gambar"
+                src="{{ asset('image/logo.png') }}"
+                alt=""
+                width="44"
+                height="44"
+            >
+
+            <span class="logo-nama">
+                Nusa<span>Host</span>
+            </span>
         </a>
 
         <p>

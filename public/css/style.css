@@ -1361,3 +1361,30 @@ body.preview-terbuka {
         transform: none;
     }
 }
+
+/* LOGO DI SAMPING NAMA WEBSITE */
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Ukuran gambar logo */
+.logo-gambar {
+    display: block;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+/* Warna nama utama */
+.logo .logo-nama {
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+/* Warna aksen nama */
+.logo .logo-nama > span {
+    color: #ffb000;
+}

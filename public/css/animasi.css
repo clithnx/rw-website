@@ -1,0 +1,71 @@
+/* ==============================
+   22. BACKGROUND HERO ANIMASI
+   ============================== */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            ellipse at 80% 30%,
+            rgba(0, 127, 200, 0.24),
+            transparent 55%
+        ),
+        linear-gradient(135deg, #070f20, #0c1e38);
+}
+
+/* Canvas memenuhi seluruh hero */
+#hero-network {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* Grid tipis di atas animasi */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(100, 190, 255, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(100, 190, 255, 0.04) 1px,
+            transparent 1px
+        );
+
+    background-size: 60px 60px;
+}
+
+/* Lapisan gelap agar tulisan tetap terbaca */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+
+    background: linear-gradient(
+        90deg,
+        rgba(7, 15, 32, 0.78) 0%,
+        rgba(7, 15, 32, 0.4) 45%,
+        rgba(7, 15, 32, 0.08) 100%
+    );
+}
+
+/* Konten berada di atas semua lapisan background */
+.hero > .container {
+    position: relative;
+    z-index: 3;
+}
